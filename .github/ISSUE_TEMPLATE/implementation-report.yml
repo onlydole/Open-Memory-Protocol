@@ -1,0 +1,53 @@
+name: Implementation report
+description: Report on something you built against the editors' draft, what mapped cleanly, and what didn't.
+title: "Implementation report: "
+labels: ["implementation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form if you prototyped against the [editors' draft](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/blob/main/SPEC.md). It adds the issue to the sprint board under Implementations.
+  - type: textarea
+    id: built
+    attributes:
+      label: What you built
+      description: The tool or library, which direction it moves memory, and the draft version it targets.
+    validations:
+      required: true
+  - type: input
+    id: demo
+    attributes:
+      label: Code or demo link
+      placeholder: https://
+    validations:
+      required: false
+  - type: dropdown
+    id: component
+    attributes:
+      label: OMP components touched
+      multiple: true
+      options:
+        - 1 Memory object and fields
+        - 2 Goals and scope
+        - 3.1 Provenance and evidence
+        - 3.2 Links and lineage
+        - 3.3 Versioning and lifecycle
+        - 3.4 Representations
+        - 3.5 Exchange
+        - 3.6 Runtime binding
+        - 3.7 Conformance profiles
+    validations:
+      required: false
+  - type: textarea
+    id: mapping
+    attributes:
+      label: What mapped cleanly and what didn't
+      description: Decisions you had to make where the draft was silent or unclear.
+    validations:
+      required: false
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions for the working group
+    validations:
+      required: false

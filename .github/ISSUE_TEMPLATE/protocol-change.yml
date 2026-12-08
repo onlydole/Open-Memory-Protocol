@@ -1,0 +1,64 @@
+name: Protocol change
+description: Propose a correction, extension, metadata change, or conformance rule for the spec.
+title: "Proposal: "
+labels: ["protocol-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose a change to the [editors' draft](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/blob/main/SPEC.md). It adds the issue to the sprint board under Protocol changes. Longer proposals can also go in `working-group/past-proposals/` as a pull request.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - Correction
+        - Extension
+        - Metadata
+        - Conformance
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: OMP component
+      options:
+        - 1 Memory object and fields
+        - 2 Goals and scope
+        - 3.1 Provenance and evidence
+        - 3.2 Links and lineage
+        - 3.3 Versioning and lifecycle
+        - 3.4 Representations
+        - 3.5 Exchange
+        - 3.6 Runtime binding
+        - 3.7 Conformance profiles
+    validations:
+      required: false
+  - type: input
+    id: spec-ref
+    attributes:
+      label: Spec section or issue ID
+      placeholder: "SPEC.md §1.2, I-19"
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What the draft says today and why it falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: The new or changed text, field, or rule.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility impact
+      description: Whether existing implementations or exported data break, and how they'd migrate.
+    validations:
+      required: false
